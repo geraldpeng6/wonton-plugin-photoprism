@@ -3,7 +3,7 @@
 services:
   photoprism:
     # 上游官方镜像（社区版），标签对应上游 261029-963b58c50 发布版，amd64 和 arm64 都有。
-    image: photoprism/photoprism:261029@sha256:9409cf8e5a6ebcbe3170d14537556cbc20997aaa307096d6eeedbfc5eeef6719
+    image: photoprism/photoprism:261223@sha256:36c7e41be3a4acb6270e69c47613520cb3a6fd3938c118291d3c3203404bfb46
     # 不写 user:：镜像入口以 root 建账号、把存储目录交给传入的 PUID:PGID，再用 setpriv 降权跑服务进程，
     # 宿主上的数据文件归用户的用户。降权前只动 /photoprism/storage，不碰只读的 originals。
     environment:
